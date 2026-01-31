@@ -1,0 +1,261 @@
+/* ================= GLOBAL ================= */
+* {
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+}
+
+/* ================= BODY ================= */
+body {
+  margin: 0;
+  background: #f2f6fb;
+  color: #333;
+  overflow-x: hidden;
+}
+
+/* ================= HEADER ================= */
+header {
+  background: #0f4c75;
+  color: #fff;
+  padding: 16px;
+  text-align: center;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+/* ================= CENTER (LOGIN / REGISTER ONLY) ================= */
+.center {
+  position: fixed;
+  /* 🔒 KEY FIX */
+  inset: 0;
+  background: #f2f6fb;
+  overflow: hidden;
+  /* stop movement */
+}
+
+/* ================= CARD ================= */
+.card {
+  position: absolute;
+  /* 🔒 KEY FIX */
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+
+  background: #ffffff;
+  padding: 30px 28px;
+  border-radius: 12px;
+  box-shadow: 0 14px 35px rgba(0, 0, 0, 0.12);
+  width: 100%;
+  max-width: 380px;
+}
+
+/* ================= HEADINGS ================= */
+.card h2,
+.card h3 {
+  text-align: center;
+  margin-bottom: 10px;
+  color: #0f4c75;
+  font-weight: 600;
+}
+
+/* ================= SUBTITLE ================= */
+.subtitle {
+  text-align: center;
+  font-size: 14px;
+  color: #6c757d;
+  margin-bottom: 22px;
+}
+
+/* ================= INPUTS & SELECT ================= */
+input,
+select {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 16px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  background-color: #fff;
+}
+
+/* FIX SELECT BEHAVIOR ON MOBILE */
+select {
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+}
+
+/* ================= BUTTON ================= */
+button {
+  width: 100%;
+  padding: 12px;
+  background: #0f4c75;
+  border: none;
+  color: white;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #0b3c5d;
+}
+
+/* ================= LINKS ================= */
+.link-text {
+  text-align: center;
+  margin-top: 18px;
+  font-size: 14px;
+}
+
+.link-text a {
+  color: #0f4c75;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.link-text a:hover {
+  text-decoration: underline;
+}
+
+/* ================= DASHBOARD CENTER ================= */
+.dashboard {
+  display: flex;
+  justify-content: center;
+  padding: 30px 10px;
+}
+
+.dashboard-box {
+  width: 100%;
+  max-width: 760px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+/* ================= FORM LABEL ================= */
+label {
+  display: block;
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+/* ================= SUMMARY ================= */
+.summary p {
+  margin: 8px 0;
+}
+
+.mini-token {
+  background: #e3f2fd;
+  padding: 4px 10px;
+  border-radius: 6px;
+  font-weight: bold;
+  color: #0f4c75;
+}
+
+/* ================= MODAL ================= */
+.modal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  justify-content: center;
+  align-items: center;
+}
+
+.modal-content {
+  background: #fff;
+  width: 90%;
+  max-width: 420px;
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+}
+
+/* ================= TOKEN STYLE ================= */
+.token-box {
+  border: 2px dashed #0f4c75;
+  padding: 15px;
+  border-radius: 10px;
+  margin: 15px 0;
+}
+
+.token-number {
+  font-size: 26px;
+  font-weight: bold;
+  color: #0f4c75;
+  margin-bottom: 10px;
+}
+
+.token-details p {
+  margin: 5px 0;
+  font-size: 14px;
+}
+
+/* ================= CLOSE BUTTON ================= */
+.close {
+  background: #ccc;
+  color: #333;
+  margin-top: 10px;
+}
+
+/* ================= DOWNLOAD BUTTON ================= */
+.download-btn {
+  margin-top: 15px;
+  background: #2e8b57;
+  border: none;
+  padding: 10px;
+  width: 100%;
+  color: white;
+  border-radius: 6px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.download-btn:hover {
+  background: #256f46;
+}
+
+/* ================= TABLET ================= */
+@media (max-width: 768px) {
+  .dashboard-box {
+    grid-template-columns: 1fr;
+    max-width: 420px;
+  }
+}
+
+/* ================= MOBILE VIEW FIX ================= */
+@media (max-width: 480px) {
+
+  body {
+    overflow-x: hidden;
+  }
+
+  .card {
+    max-width: 340px;
+    padding: 22px 18px;
+  }
+
+  input,
+  select,
+  button {
+    font-size: 14px;
+    min-height: 44px;
+  }
+
+  .summary p {
+    font-size: 13px;
+    word-break: break-word;
+  }
+
+  .modal-content {
+    width: 92%;
+    max-width: 360px;
+  }
+}
